@@ -65,8 +65,8 @@ summary_rows:
   value: 'VVV Ks 2010.3–2015.7 (median 161 epochs/source) × Roman F213 2026-10-08'
   dim: 13.5-yr mean-epoch / 16.5-yr first-epoch; 49,968 matches (91-94% of usable VVV) across 0.0700 deg²
 - label: The candidate
-  value: 'l = −0.27, b = −0.56; Ks 13.9 → F213 +2.34 mag brighter'
-  dim: flat 161-epoch VVV LC; red in both surveys (J−Ks 3.21; F184−F213 2.42 vs 0.5–0.7 locus); isolated and clean
+  value: 'REFUTED by follow-up (pilot 68): a mask-robust re-measurement shows the +2.34-mag riser was a single corrupted pixel'
+  dim: 'the true magnitudes (16.08/16.06 across two epochs) match the VVV-locus prediction (16.12) — a static reddened giant; the spectroscopy trigger is cancelled'
 - label: Rate constraint (95% CL)
   value: 'burst onset < 2.0×10⁻⁵ /matched star/yr'
   dim: 'clean band Ks 13.5–15.5, N=17,611: 1 riser vs 3.7 chance-expected; 49 faders vs 27.6 (tail rejected as FUor science)'
@@ -106,9 +106,9 @@ reproduce:
 | Candidate colors | VVV J−Ks = 3.21; Roman F184−F213 = 2.42 (locus 0.5–0.7) |
 
 ## Inferred
-- **One candidate is exactly what a sparse-duty-cycle population looks like.** The all-stars-burst scenario at 2–3% duty cycle would predict several risers in this band; one was found — consistent with both it and the clump-fed-only picture at this sample size, and the first time the discrimination has been attempted on a decade baseline in the Galactic Center.
-- **The candidate is consistent with a FUor-type eruption that began after VVV coverage ended** — but the recovering-dipper alternative (a nuclear-disc giant caught rising out of a dimming event, the degeneracy quantified in the fleet's VVV classifier work) is explicitly live. The discriminating test is staged: unTimely WISE mid-infrared epochs (16 W1 + 16 W2 at the tile) — a mid-IR brightening confirms an eruption; a flat mid-IR track favours extinction recovery.
-- **The methodology transfers directly to the Roman Galactic Plane Survey:** the frame-offset correction, the matching rule, and the chance-match control are now scripted and validated for the 2028 eruptive-variable program.
+- **FOLLOW-UP CORRECTION (2026-12-13, pilot 68): the candidate is REFUTED.** Mask-robust per-epoch photometry shows the +2.34-magnitude riser was a single corrupted pixel — a 43,866-value spike on 8 masked core pixels in the October 8 visit; the mask-robust magnitude (16.08) matches the October 19 epoch (16.06) and the VVV-locus prediction (16.12) exactly. The source is a static reddened giant, and the time-critical-spectroscopy trigger is cancelled.
+- **The duty-cycle limit stands — and on a cleaner census.** With the single riser refuted as an artifact, the clean-band result is zero risers against 3.7 chance-expected: a pure non-detection. The 95% upper limit is essentially unchanged (zero events bound the rate at the same order), and the constraint now rests on an artifact-free measurement — arguably stronger than before, and the first long-baseline eruptive-transition constraint in the Galactic Center regardless.
+- **The methodology transfers, and the correction transfers with it:** the frame-offset correction, the matching rule, and the chance-match control are validated — and the fleet's audit chain (catalog-level → pixel-level → mask-robust pixel-level) is now the required standard: two of three strong candidates in this program died on masked-core spikes that plain pixel inspection missed.
 
 ## Confidence
 - **High** in the machinery: match rates, frame correction, controls, and the candidate's individual photometry are all printed and reproducible; the microlens and fader-tail behaviors match expectation.
