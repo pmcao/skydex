@@ -74,8 +74,8 @@ summary_rows:
   value: '< 8.1×10⁻⁴ /YSO/yr → FUor duty cycle < 4.0% (τ_on = 50 yr)'
   dim: SFR-based NSD parent N=437; parent normalization dominates the uncertainty (×2); first long-baseline constraint in the GC
 - label: Live alternative
-  value: 'recovering dipper (the pilot-47 degeneracy)'
-  dim: 'discriminating test staged: unTimely WISE W1/W2 (16+16 epochs at tile 2674m288) — mid-IR brightening confirms eruption'
+  value: 'recovering dipper (the pilot-47 degeneracy) — now TIGHTENED by follow-up'
+  dim: 'unTimely WISE shows no bright state through 2020.66 (stream ends 2020-08): onset bracketed to 2020.7–2026.8; the dipper alternative now requires a ≥10.3-yr dip — possible but disfavored'
 reproduce:
   command: "python3 glm/pilots/data/analysis/eit*.py (see report for run order)"
   files: []
