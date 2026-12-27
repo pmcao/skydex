@@ -34,9 +34,9 @@ summary_rows:
   - label: Wobble detection floor
     value: "~0.35 mas floor (rho = +0.450)"
     dim: "Apparent diameter shrinks 19x (48.0 -> 2.51 mas); p90(k1) flat 0-40 km (0.301-0.312), drops >40 km"
-  - label: Usage guidance
-    value: "Use |sin(beta)| or DAMIT subset"
-    dim: "Model ~0.35 mas wobble floor before interpreting k1 size trends (Mitra & Cao 2026)"
+  - label: Companion preprint
+    value: "Zenodo 10.5281/zenodo.25668328"
+    dim: "Open-access RNAAS data-caveat preprint (CC BY 4.0) · use |sin(beta)| & model 0.35 mas floor"
 reproduce:
   command: "python3 findings/code/gaia-dr4-binary-asteroid-pole-folding/verify.py"
   files:
@@ -55,7 +55,7 @@ credit:
 data:
   survey: "ESA Gaia DR4"
   release: "Gaia DR4 (2026)"
-  usage_rules: "Public ESA Gaia DR4 Solar System binary-asteroid tables."
+  usage_rules: "CC BY 4.0 (https://doi.org/10.5281/zenodo.25668328). Public ESA Gaia DR4 Solar System binary-asteroid tables."
 known_check:
   date: "2026-12-26"
   sources:
@@ -85,3 +85,5 @@ Cross-matching against `astrometric_satellite_detections` shows that Gaia\x27s a
 ## Usage Guidance
 
 Population studies using Gaia DR4 `AstrometricSatellitePhysModel` should (1) analyze $|\sin\beta|$ or isolate integer-grid literature poles before testing prograde-retrograde balance, and (2) forward-model the $\sim 0.35$ mas astrometric wobble floor before interpreting $k_1$ size trends.
+
+**Companion Preprint (Open Access PDF):** [Zenodo DOI 10.5281/zenodo.25668328](https://doi.org/10.5281/zenodo.25668328)
