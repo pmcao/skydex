@@ -1,0 +1,14 @@
+{
+  "HIP": "27918",
+  "chi2": "1.078e+01",
+  "pmRAhg": "78.599",
+  "pmDEhg": "-645.425",
+  "e_pmRAhg": "0.038",
+  "e_pmDEhg": "0.025",
+  "pmRApmDEhg": "-0.0788",
+  "EpochRAgaia": "2016.2",
+  "EpochDEgaia": "2016.5",
+  "EpochRAhip": "1991.6",
+  "EpochDEhip": "1991.8",
+  "plx": "38.9276"
+}
